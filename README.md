@@ -259,5 +259,5 @@ python main.py              # set SERVER_URL before running
 
 ## Acknowledgements
 
-Capstone Design, Department of Information and Communication Engineering, Sungkyul University (Spring 2026).
+Capstone Design, Department of Information and Communication Engineering (Spring 2026).
 Advised by Prof. Kiho Yoon and Prof. Bokrae Jung, with mentoring from Sangdong Ahn (LG Electronics).
