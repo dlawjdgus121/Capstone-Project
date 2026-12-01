@@ -234,7 +234,7 @@ python main.py              # set SERVER_URL before running
 
 | <img src="https://github.com/clavexn.png" width="96" /> | <img src="https://github.com/dlawjdgus121.png" width="96" /> | <img src="https://github.com/LeeSeongJinn.png" width="96" /> | <img src="https://github.com/Jjyo04.png" width="96" /> | <img src="https://github.com/gracey0000.png" width="96" /> | <img src="https://github.com/kbhhh.png" width="96" /> |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| **Dayeon Jang** | **Jeonghyun Lim** | **Seongjin Lee** | **Jiho Oh** | **Eunhye Yu** | **Byeonghyun Kim** |
+| **Dayeon Jang** | **Jeonghyun Lim** | **Seongjin Lee** | **Jeeho Oh** | **Eunhye Yu** | **Byeonghyun Kim** |
 | Leader · AI · SW | AI · SW | HW · SW | SW | SW | SW |
 | [@clavexn](https://github.com/clavexn) | [@dlawjdgus121](https://github.com/dlawjdgus121) | [@LeeSeongJinn](https://github.com/LeeSeongJinn) | [@Jjyo04](https://github.com/Jjyo04) | [@gracey0000](https://github.com/gracey0000) | [@kbhhh](https://github.com/kbhhh) |
 
