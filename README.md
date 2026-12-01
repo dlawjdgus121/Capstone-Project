@@ -249,7 +249,7 @@ python main.py              # set SERVER_URL before running
 | Dayeon Jang | Project lead; VLM fine-tuning; SGLang inference server integration; Gemini orchestrator design; model evaluation; network latency optimization via HTTP connection reuse; enclosure modeling |
 | Jeonghyun Lim | VLM fine-tuning and Multi-LoRA training; prompt engineering; model evaluation; dataset preprocessing and Qwen-based augmentation; mobile-to-server latency optimization; enclosure modeling |
 | Seongjin Lee | WebRTC/LiveKit streaming architecture; rendering latency optimization; hand-tracking algorithm; camera initialization; hardware implementation; enclosure modeling |
-| Jiho Oh | UI/UX design and development; parallel manual-structuring module using Gemini; pipeline development; demo testing |
+| Jeeho Oh | UI/UX design and development; parallel manual-structuring module using Gemini; pipeline development; demo testing |
 | Eunhye Yu | Dataset capture; WebSocket communication testing; network latency testing |
 | Byeonghyun Kim | Dataset capture; WebSocket communication testing; Cloudflare Tunnel integration |
 
